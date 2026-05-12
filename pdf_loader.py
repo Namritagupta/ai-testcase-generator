@@ -14,7 +14,6 @@ st.text("WELCOME TO TESTCASE GENERATOR..... LET'S START")
 st.spinner("Transcribing...")
 requirement=st.text_area("Enter requirement")
 pdf_uploaded=st.file_uploader("Upload File",type=["pdf"])  
-col1,col2=st.columns(2)
 
 
 #if pdf is uploaded
